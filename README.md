@@ -1,10 +1,12 @@
-# windymusicrpc
+# WindyMusicRPC
 
-An Electron application with React and TypeScript
+!! wip it doesnt do anything yet
 
-## Recommended IDE Setup
+Discord RPC for your music players!
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+AND its human made. unlike SOME discord music RPCs out there.
+
+I may not have made it as quick as you but I put my brain power and soul into this program.
 
 ## Project Setup
 
