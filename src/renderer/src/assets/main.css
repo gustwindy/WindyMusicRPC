@@ -1,0 +1,60 @@
+@font-face {
+    font-family: "Sniglet";
+    src: url("fonts/Sniglet.ttf");
+}
+
+body,
+#root {
+    font-family: "Sniglet", sans-serif;
+    color: #F0DDFF;
+    font-size: 14px;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    background-color: #261051;
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+    overflow: hidden;
+}
+
+#window-bar {
+    app-region: drag;
+    background-color: #20084a;
+    height: 24px;
+    width: 100%;
+
+    border-bottom: solid 1px #4f3f5c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .status {
+        margin-right: 4px;
+        height: 7px;
+        width: 7px;
+        border-radius: 7px;
+        background: #64587a;
+    }
+
+    .close {
+        right: 5px;
+        position: absolute;
+        padding-left: 5px;
+        padding-right: 5px;
+        app-region: no-drag;
+    }
+
+    .close:hover {
+        background: #64587a77;
+        border-radius: 20px;
+    }
+}
+
+#content {
+    border-radius: 14px;
+    border: solid 1px #A593B4;
+    background-color: #3B2266;
+    margin: 16px;
+    flex: 1;
+}
